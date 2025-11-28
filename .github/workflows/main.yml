@@ -1,0 +1,17 @@
+---
+name: worflow to run linux commands
+on: workflow_dispatch  # manually run the workflow
+jobs:
+    job1:
+      runs-on: ubuntu-latest   # vm1
+      steps:
+        - name: run linux command 
+          run: echo "Hello All"
+    job2:
+      runs-on: ubuntu-24.04  #vm2 
+      steps:
+        - name: run multiple linux commands 
+          run: |
+           hostname -s 
+           echo "Thank you All!"
+      
